@@ -1,6 +1,6 @@
 ---
-title: "Posts by Year"
-permalink: /posts/
+title: "Commit History"
+permalink: /commits/
 layout: posts
 author_profile: true
 ---
