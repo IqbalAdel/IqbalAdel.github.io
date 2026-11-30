@@ -5,3 +5,5 @@ Gemfile.lock
 docker-compose.yml
 .jekyll-patch/*
 .jekyll-patch
+tips
+tips/*
