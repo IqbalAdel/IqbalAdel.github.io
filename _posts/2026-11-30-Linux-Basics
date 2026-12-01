@@ -1,0 +1,28 @@
+---
+title: "Basic Commands for Linux Systems and other tidbits"
+date: 2026-11-30T16:25:00
+categories:
+  - technology
+  - software
+tags:
+  - linux
+---
+
+I am doing an online course for Linux and using the following sections and chapters to gather my thoughts as I study along. Therefore this commit will not be as polished to read and might get edited in the future:
+
+To run a command with administrator rights, use sudo in the beginnin like: 
+``` linux
+sudo apt update  
+```
+
+to clear the terminal of lines for better overview, use 
+
+```linux
+clear
+```
+
+The terminal is the graphical window that takes in user input, the shell is the program that interprets and executes user commands via the operating system's kernel.
+Different kinds of terminals: 
+gnome-terminal, iTerm2, Windows Terminal
+Different kinds of shells: 
+bash, zsh, fish, PowerShell, sh
